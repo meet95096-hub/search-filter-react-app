@@ -1,0 +1,43 @@
+.error-container {
+  max-width: 500px;
+  margin: 4rem auto;
+  padding: 3rem 2rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  border-top: 4px solid var(--heart-color);
+  animation: slideUp var(--transition-normal) forwards;
+}
+
+.error-icon-wrapper {
+  display: inline-flex;
+  padding: 1rem;
+  background: rgba(244, 63, 94, 0.1);
+  color: var(--heart-color);
+  border-radius: var(--radius-full);
+  margin-bottom: 1.5rem;
+}
+
+.error-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.error-msg {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.btn-retry {
+  margin: 0 auto;
+}
+
+.btn-retry svg {
+  transition: transform var(--transition-normal);
+}
+
+.btn-retry:hover svg {
+  transform: rotate(180deg);
+}
